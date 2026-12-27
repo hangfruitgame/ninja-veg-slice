@@ -55,8 +55,8 @@ h1 span { background: var(--accent-gradient); -webkit-background-clip: text; -we
 .btn-secondary:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
 .hero-visual { display: flex; justify-content: center; }
 .screen-frame { position: relative; width: 100%; max-width: 620px; padding: 10px; border-radius: 26px; background: linear-gradient(145deg, rgba(163, 230, 53, 0.35), rgba(245, 158, 11, 0.25), rgba(255, 255, 255, 0.08)); box-shadow: 0 28px 60px rgba(0, 0, 0, 0.52); }
-.screen-frame img { display: block; width: 100%; height: auto; border-radius: 18px; }
-.hero-icon-float { position: absolute; bottom: -18px; left: -18px; width: 88px; height: 88px; border-radius: 22px; border: 3px solid rgba(255, 255, 255, 0.85); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.55); }
+.screen-frame > img:not(.hero-icon-float) { display: block; width: 100%; height: auto; border-radius: 18px; }
+.screen-frame > .hero-icon-float { position: absolute; bottom: -18px; left: -18px; width: 88px; height: 88px; max-width: 88px; border-radius: 22px; border: 3px solid rgba(255, 255, 255, 0.85); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.55); object-fit: cover; z-index: 2; }
 .section { max-width: 1180px; margin: 4rem auto; padding: 0 2rem; }
 .section-header { text-align: center; margin-bottom: 2.5rem; }
 .section-header h2 { font-family: 'Outfit', sans-serif; font-size: clamp(1.9rem, 3vw, 2.5rem); font-weight: 800; margin-bottom: 0.6rem; }
@@ -90,6 +90,6 @@ footer { border-top: 1px solid var(--card-border-subtle); padding: 2rem; text-al
 .footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 0.85rem; }
 .footer-links a { color: var(--text-muted); text-decoration: none; }
 .footer-links a:hover { color: var(--accent); }
-@media (max-width: 960px) { .hero { grid-template-columns: 1fr; gap: 2.5rem; margin-top: 2.5rem; text-align: center; } .hero-desc { margin-left: auto; margin-right: auto; } .cta-buttons { justify-content: center; } .feature-grid { grid-template-columns: repeat(2, 1fr); } .hero-icon-float { width: 72px; height: 72px; bottom: -14px; left: 10px; } }
+@media (max-width: 960px) { .hero { grid-template-columns: 1fr; gap: 2.5rem; margin-top: 2.5rem; text-align: center; } .hero-desc { margin-left: auto; margin-right: auto; } .cta-buttons { justify-content: center; } .feature-grid { grid-template-columns: repeat(2, 1fr); } .screen-frame > .hero-icon-float { width: 72px; height: 72px; max-width: 72px; bottom: -14px; left: 10px; } }
 @media (max-width: 640px) { header { padding: 1rem 1.25rem; flex-wrap: wrap; gap: 0.75rem; } nav { gap: 1rem; } .feature-grid { grid-template-columns: 1fr; } .doc-card { padding: 1.65rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }
